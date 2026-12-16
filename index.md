@@ -12,6 +12,7 @@ The extension stores preferences, the Bridge address, imported route data, aircr
 
 ## Requests to external services
 
+- **Runway overlays in the AirQuest test version** use [OurAirports](https://ourairports.com/data/) public-domain data for simulation only. GitHub serves small files by two-letter airport prefix and receives the request IP address. These requests omit aircraft coordinates, full airport codes and account credentials. The extension caches files locally for up to seven days. [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 - **AirQuest** provides the selected route, aerodrome or waypoint data and airspace information. The extension uses the site's existing browser session when a requested route requires it. The extension does not collect or store account credentials. [AirQuest](https://v3.airquest.cz/)
 - **Open-Meteo** receives planned route coordinates for terrain elevations and forecast winds. [Open-Meteo](https://open-meteo.com/)
 - **Aviation Weather Center** receives airport codes or an approximate local search area to retrieve METAR information. [Aviation Weather Center](https://aviationweather.gov/)
